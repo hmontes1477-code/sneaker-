@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Sneaker Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">YourSneaks</div>
+      <nav class="main-nav">
+        <button class="nav-btn" data-cat="all">All</button>
+        <button class="nav-btn" data-cat="sneakers">Sneakers</button>
+        <button class="nav-btn" data-cat="new">New</button>
+        <button class="nav-btn" data-cat="sale">Sale</button>
+      </nav>
+      <div class="header-right">
+        <input id="search" placeholder="Search sneakers..." />
+        <button id="cart-toggle">Cart (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Fresh Drops. Authentic Kicks.</h1>
+        <p>New arrivals every week — curated streetwear & sneakers.</p>
+        <a href="#products" class="cta">Shop New Arrivals</a>
+      </div>
+    </section>
+
+    <section id="products" class="container products-section">
+      <div class="toolbar">
+        <div id="results-info"></div>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <!-- Product Modal -->
+  <div id="product-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close-modal">×</button>
+      <div class="modal-left">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-right">
+        <h2 id="modal-title"></h2>
+        <div id="modal-brand" class="brandline"></div>
+        <div id="modal-price" class="price"></div>
+        <p id="modal-desc"></p>
+        <label>Size</label>
+        <select id="modal-size"></select>
+        <button id="add-to-cart">Add to cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart -->
+  <aside id="cart" class="cart hidden">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="close-cart">Close</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
+      <button id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span id="year"></span> YourSneaks — Authentic streetwear & sneakers</div>
+      <div class="socials">
+        <a href="#" target="_blank">Instagram</a> · <a href="#" target="_blank">Contact</a>
+      </div>
